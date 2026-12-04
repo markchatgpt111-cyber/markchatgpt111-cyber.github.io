@@ -1,0 +1,535 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Кедр и Пар — Отделка парных и банных комплексов под ключ</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%23161210' stroke='%23d89c62' stroke-width='2.4'/%3E%3C/svg%3E">
+  <meta name="description" content="Отделка частных парных и коммерческих банных комплексов под ключ. Канадский кедр, термоосина и липа со своего тёплого склада, 3D-макет и оплата по факту работ.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Onest:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js"
+      }
+    }
+  </script>
+</head>
+<body>
+  <div class="scroll-line" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- ═══ HEADER ═══ -->
+  <header class="header" data-header>
+    <div class="wrap header-inner">
+      <a class="logo" href="#top" aria-label="Кедр и Пар — на главную">
+        <span class="logo-mark" aria-hidden="true"></span>
+        <span class="logo-text">КЕДР И ПАР</span>
+      </a>
+
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="#about">О мастерской</a>
+        <a href="#configurator">3D-макет</a>
+        <a href="#projects">Наши работы</a>
+        <a href="#materials">Материалы</a>
+        <a href="#estimate">Расчёт</a>
+      </nav>
+
+      <div class="header-right">
+        <a class="header-phone" href="tel:+74958421960">+7 (495) 842-19-60</a>
+        <a class="btn-header" href="#estimate">Оставить заявку</a>
+        <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false" data-burger>
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" data-drawer aria-hidden="true">
+    <nav>
+      <a href="#about">О мастерской</a>
+      <a href="#configurator">3D-макет парной</a>
+      <a href="#projects">Наши работы</a>
+      <a href="#materials">Материалы</a>
+      <a href="#estimate">Расчёт сметы</a>
+    </nav>
+    <div class="drawer-foot">
+      <a href="tel:+74958421960">+7 (495) 842-19-60</a>
+      <a class="btn-primary" href="#estimate">Рассчитать стоимость</a>
+    </div>
+  </div>
+
+  <main id="top">
+    <!-- ═══ 1. HERO ═══ -->
+    <section class="hero" aria-labelledby="hero-h1">
+      <div class="hero-media" aria-hidden="true">
+        <img src="./assets/hero-sauna.jpg" alt="Парная из канадского кедра с панорамным окном и тёплой подсветкой" width="1408" height="768" fetchpriority="high">
+        <canvas id="steam-canvas"></canvas>
+        <div class="hero-scrim"></div>
+      </div>
+
+      <div class="wrap hero-grid">
+        <div class="hero-top">
+          <div class="hero-offer">
+            <h1 id="hero-h1" class="hero-h1">
+              <span class="mask-line"><span>ОТДЕЛКА ПАРНЫХ</span></span>
+              <span class="mask-line"><span>ПОД КЛЮЧ</span></span>
+            </h1>
+            <p class="hero-sub">Древесина со своего тёплого склада, аккуратный монтаж и оплата по этапам — для частных бань и банных комплексов.</p>
+            <div class="hero-pills">
+              <span class="pill-sand">От 14 до 30 дней</span>
+              <a class="pill-glass" href="#configurator">
+                <span>Посмотреть в 3D</span>
+                <svg class="ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 11.5 11.5 4.5M6 4.5h5.5V10"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-bottom">
+          <div class="hero-monument">
+            <p class="hero-eyebrow">Тёплое дерево и мягкий пар</p>
+            <div class="hero-giant" aria-hidden="true">БАНЯ</div>
+          </div>
+
+          <a class="hero-cta-card" href="#estimate">
+            <p>Подберём породу дерева, печь и посчитаем смету под размеры вашей парной</p>
+            <div class="hero-cta-row">
+              <span>Бесплатный расчёт</span>
+              <span class="cta-circle" aria-hidden="true">
+                <svg class="ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 11.5 11.5 4.5M6 4.5h5.5V10"/></svg>
+              </span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ 2. METRICS STRIP ═══ -->
+    <section class="metrics" aria-label="Показатели мастерской">
+      <div class="wrap metrics-grid">
+        <article class="metric" data-reveal>
+          <span class="metric-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.35"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-9.5Z"/><path d="M9 21v-6h6v6"/></svg>
+          </span>
+          <div>
+            <strong class="metric-val" data-count="500" data-suffix="+">500+</strong>
+            <p>парных сдали с 2016 года</p>
+          </div>
+        </article>
+        <article class="metric" data-reveal>
+          <span class="metric-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.35"><circle cx="12" cy="12" r="9"/><path d="M8.5 14.2c.9 1.3 2.1 2 3.5 2s2.6-.7 3.5-2"/><circle cx="9.2" cy="10" r=".8" fill="currentColor"/><circle cx="14.8" cy="10" r=".8" fill="currentColor"/></svg>
+          </span>
+          <div>
+            <strong class="metric-val" data-count="98" data-suffix="%">98%</strong>
+            <p>клиентов советуют нас друзьям</p>
+          </div>
+        </article>
+        <article class="metric" data-reveal>
+          <span class="metric-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.35"><path d="M12 3 5 6v6c0 4.6 3 8 7 9 4-1 7-4.4 7-9V6l-7-3Z"/><path d="m9.2 12.2 2 2 3.8-4"/></svg>
+          </span>
+          <div>
+            <strong class="metric-val" data-count="5" data-suffix=" лет">5 лет</strong>
+            <p>гарантия на отделку и свет</p>
+          </div>
+        </article>
+        <article class="metric" data-reveal>
+          <span class="metric-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.35"><circle cx="12" cy="12" r="9"/><path d="M3.6 9h16.8M3.6 15h16.8M12 3a13.5 13.5 0 0 1 0 18M12 3a13.5 13.5 0 0 0 0 18"/></svg>
+          </span>
+          <div>
+            <strong class="metric-val" data-count="3" data-suffix=" страны">3 страны</strong>
+            <p>прямые поставки древесины</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ═══ 3. ABOUT + PANORAMA ═══ -->
+    <section class="about" id="about" aria-labelledby="about-h2">
+      <div class="wrap">
+        <div class="about-head">
+          <div data-reveal>
+            <p class="kicker">О мастерской</p>
+            <h2 id="about-h2" class="section-h2">Отделка парной — это больше, чем просто вагонка</h2>
+          </div>
+          <div class="about-copy">
+            <p class="manifesto" data-manifesto>Храним доску на своём тёплом складе, поэтому дерево не ведёт и не рассыхается после десятков протопок. В столярном цехе сами собираем полки, спинки и соляные вставки. Смету считаем заранее, оплата проходит по этапам после приёмки. Работаем с частными домами и сетями бань.</p>
+            <div class="about-actions">
+              <a class="btn-primary" href="#configurator">
+                <span>Открыть 3D-макет</span>
+                <svg class="ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+              </a>
+              <a class="link-under" href="#projects">Смотреть готовые объекты</a>
+            </div>
+          </div>
+        </div>
+
+        <figure class="panorama" data-reveal data-parallax>
+          <div class="panorama-frame">
+            <img src="./assets/panorama-sauna.jpg" alt="Парная из термоосины с дровяной печью и мягкой подсветкой" width="1408" height="768" loading="lazy">
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ═══ 4. CLEAN ARCHITECTURAL 3D SAUNA VIEWER (60 FPS) ═══ -->
+    <section class="configurator" id="configurator" aria-labelledby="conf-h2">
+      <div class="wrap">
+        <div class="conf-head" data-reveal>
+          <div>
+            <p class="kicker">Примерка отделки</p>
+            <h2 id="conf-h2" class="section-h2">Посмотрите парную в 3D</h2>
+          </div>
+          <p class="conf-lead">Покрутите макет мышкой или пальцем, сравните оттенки дерева и свет под полками — ориентир по цене обновится сразу.</p>
+        </div>
+
+        <div class="conf-card" data-reveal>
+          <div class="conf-viewport">
+            <canvas id="sauna-3d" aria-label="Интерактивный 3D-макет парной"></canvas>
+            <div class="conf-overlay-top">
+              <span class="conf-hint">Потяните, чтобы повернуть</span>
+              <button type="button" class="conf-reset" data-3d-reset>Исходный вид</button>
+            </div>
+          </div>
+
+          <aside class="conf-panel">
+            <div class="conf-block">
+              <span class="conf-title">Порода дерева</span>
+              <div class="wood-grid" role="radiogroup" aria-label="Выбор породы дерева">
+                <button type="button" class="wood-btn is-active" data-wood="cedar">
+                  <span class="swatch swatch-cedar"></span>
+                  <span><strong>Канадский кедр</strong><small>Тёплый оттенок и хвойный аромат</small></span>
+                </button>
+                <button type="button" class="wood-btn" data-wood="thermo">
+                  <span class="swatch swatch-thermo"></span>
+                  <span><strong>Термоосина</strong><small>Тёмный благородный тон</small></span>
+                </button>
+                <button type="button" class="wood-btn" data-wood="linden">
+                  <span class="swatch swatch-linden"></span>
+                  <span><strong>Липа светлая</strong><small>Светлая доска, не обжигает</small></span>
+                </button>
+                <button type="button" class="wood-btn" data-wood="alder">
+                  <span class="swatch swatch-alder"></span>
+                  <span><strong>Чёрная ольха</strong><small>Спокойный янтарь для банных залов</small></span>
+                </button>
+              </div>
+            </div>
+
+            <div class="conf-block">
+              <span class="conf-title">Подсветка полков</span>
+              <div class="light-row">
+                <button type="button" class="chip-btn is-active" data-light="amber">Тёплый янтарь</button>
+                <button type="button" class="chip-btn" data-light="warm">Вечерний</button>
+                <button type="button" class="chip-btn" data-light="bright">Светлый зал</button>
+              </div>
+            </div>
+
+            <div class="conf-block">
+              <span class="conf-title">Детали парной</span>
+              <div class="opt-stack">
+                <label class="opt-check">
+                  <input type="checkbox" checked data-opt-salt>
+                  <span>Вставка из гималайской соли с подсветкой</span>
+                </label>
+                <label class="opt-check">
+                  <input type="checkbox" checked data-opt-steam>
+                  <span>Лёгкий пар над каменкой</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="conf-summary">
+              <div class="conf-price-row">
+                <div>
+                  <small>Ориентир для парной 12 м²</small>
+                  <strong data-3d-price>от 485 000 ₽</strong>
+                </div>
+                <span class="conf-days" data-3d-days>16–20 дней</span>
+              </div>
+              <a class="btn-primary full" href="#estimate" data-apply-3d>
+                <span>Посчитать под мои размеры</span>
+                <svg class="ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+              </a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ 5. POPULAR WORKS ═══ -->
+    <section class="projects" id="projects" aria-labelledby="proj-h2">
+      <div class="wrap">
+        <div class="proj-top" data-reveal>
+          <div>
+            <p class="kicker">Готовые объекты</p>
+            <h2 id="proj-h2" class="section-h2">Популярные работы</h2>
+          </div>
+          <div class="proj-controls">
+            <div class="filter-bar" role="tablist" aria-label="Фильтр проектов">
+              <button type="button" class="filter-btn is-active" data-filter="all">Все</button>
+              <button type="button" class="filter-btn" data-filter="private">Частные бани</button>
+              <button type="button" class="filter-btn" data-filter="complex">Банные комплексы</button>
+              <button type="button" class="filter-btn" data-filter="premium">Премиум</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="proj-grid">
+          <article class="pcard" data-cat="private premium" data-tilt data-reveal data-project-id="lahta">
+            <div class="pcard-media">
+              <span class="pcard-badge">Хит</span>
+              <img src="./assets/project-cedar.jpg" alt="Лахтинские бани — парная из липы и кедра" loading="lazy">
+            </div>
+            <div class="pcard-body">
+              <div>
+                <h3>Лахтинские бани</h3>
+                <p>Парная из липы и кедра, скрытая подсветка, панорама на лес</p>
+                <span class="pcard-meta">14 м² · 18 дней · от 520 000 ₽</span>
+              </div>
+              <button type="button" class="pcard-arrow" aria-label="Подробнее о проекте Лахтинские бани">
+                <svg class="ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+              </button>
+            </div>
+          </article>
+
+          <article class="pcard" data-cat="complex" data-tilt data-reveal data-project-id="mytishi">
+            <div class="pcard-media">
+              <span class="pcard-badge">Комплекс</span>
+              <img src="./assets/project-complex.jpg" alt="Мытищинские бани — отделка банного комплекса под ключ" loading="lazy">
+            </div>
+            <div class="pcard-body">
+              <div>
+                <h3>Мытищинские бани</h3>
+                <p>Три коммерческие парные и комната отдыха для банного комплекса</p>
+                <span class="pcard-meta">68 м² · 28 дней · сеть бань</span>
+              </div>
+              <button type="button" class="pcard-arrow" aria-label="Подробнее о проекте Мытищинские бани">
+                <svg class="ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+              </button>
+            </div>
+          </article>
+
+          <article class="pcard" data-cat="private premium" data-tilt data-reveal data-project-id="thermo">
+            <div class="pcard-media">
+              <span class="pcard-badge">Премиум</span>
+              <img src="./assets/project-thermo.jpg" alt="Парная из термоосины с дровяной печью" loading="lazy">
+            </div>
+            <div class="pcard-body">
+              <div>
+                <h3>Парная из термоосины</h3>
+                <p>Парящий полок, широкая доска и дровяная печь со сланцем</p>
+                <span class="pcard-meta">16 м² · 21 день · от 640 000 ₽</span>
+              </div>
+              <button type="button" class="pcard-arrow" aria-label="Подробнее о проекте Парная из термоосины">
+                <svg class="ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ 6. MATERIALS GALLERY (Clean editorial, zero 01/02/03/04 slop) ═══ -->
+    <section class="materials" id="materials" aria-labelledby="mat-h2">
+      <div class="wrap">
+        <div class="mat-head" data-reveal>
+          <div>
+            <p class="kicker">Материалы</p>
+            <h2 id="mat-h2" class="section-h2">Из чего собираем парную</h2>
+          </div>
+          <p class="mat-note">Каждая партия дерева лежит на нашем тёплом складе и отбирается вручную перед выездом на объект.</p>
+        </div>
+
+        <div class="mat-grid">
+          <article class="mcard" data-reveal>
+            <img src="./assets/hero-sauna.jpg" alt="Стены и полки из канадского кедра" loading="lazy">
+            <div class="mcard-scrim"></div>
+            <div class="mcard-content">
+              <h3>Кедр и липа</h3>
+              <p>Ровная доска без сучков, мягкий хвойный аромат и гладкие полки, на которых комфортно сидеть.</p>
+            </div>
+          </article>
+
+          <article class="mcard" data-reveal>
+            <img src="./assets/detail-stove.jpg" alt="Дровяная каменная печь" loading="lazy">
+            <div class="mcard-scrim"></div>
+            <div class="mcard-content">
+              <h3>Дровяные и электропечи</h3>
+              <p>Подбираем печь под кубатуру парной и собираем безопасный дымоход с защитой стен.</p>
+            </div>
+          </article>
+
+          <article class="mcard" data-reveal>
+            <img src="./assets/detail-stones.jpg" alt="Банные камни в каменке" loading="lazy">
+            <div class="mcard-scrim"></div>
+            <div class="mcard-content">
+              <h3>Жадеит и кварцит</h3>
+              <p>Плотные камни долго держат жар, дают мягкий лёгкий пар и не крошатся от воды.</p>
+            </div>
+          </article>
+
+          <article class="mcard" data-reveal>
+            <img src="./assets/panorama-sauna.jpg" alt="Скрытый тёплый свет и вентиляция" loading="lazy">
+            <div class="mcard-scrim"></div>
+            <div class="mcard-content">
+              <h3>Свет и вентиляция</h3>
+              <p>Скрытая влагозащищённая подсветка под полками и приток свежего воздуха под печь.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ 7. CLEAN EDITORIAL ESTIMATE CALCULATOR (Light Stone-Sand, human UI) ═══ -->
+    <section class="estimate" id="estimate" aria-labelledby="est-h2">
+      <div class="wrap est-grid">
+        <div class="est-left" data-reveal>
+          <p class="kicker">Расчёт проекта</p>
+          <h2 id="est-h2" class="section-h2">Посчитаем смету под вашу парную</h2>
+          <p class="est-sub">Выберите параметры справа, чтобы увидеть ориентир по бюджету и срокам. Точную сумму фиксируем в договоре после замера, без скрытых доплат.</p>
+
+          <ul class="est-list">
+            <li>
+              <strong>Замер с образцами дерева</strong>
+              <p>Мастер привезёт доски кедра, термоосины и липы, чтобы вы выбрали оттенок вживую.</p>
+            </li>
+            <li>
+              <strong>Своя бригада и столярка</strong>
+              <p>Полки, спинки и соляные вставки изготавливаем заранее — на объекте меньше пыли и шума.</p>
+            </li>
+            <li>
+              <strong>Пробная протопка при сдаче</strong>
+              <p>Проверяем тягу, пар и подсветку вместе с вами, и только после этого закрываем финальный этап.</p>
+            </li>
+          </ul>
+        </div>
+
+        <form class="calc-card" data-calc data-reveal>
+          <div class="calc-row">
+            <span class="calc-label">Где делаем парную</span>
+            <div class="pill-group" data-calc-type>
+              <button type="button" class="chip-btn is-active" data-val="private">Частный дом</button>
+              <button type="button" class="chip-btn" data-val="complex">Банный комплекс</button>
+              <button type="button" class="chip-btn" data-val="spa">Отель / СПА</button>
+            </div>
+          </div>
+
+          <div class="calc-row">
+            <div class="calc-label-flex">
+              <label for="area-range" class="calc-label">Площадь парной</label>
+              <strong class="area-out" data-area-out>12 м²</strong>
+            </div>
+            <input id="area-range" type="range" min="4" max="45" value="12" step="1" class="range-input">
+            <div class="range-ticks"><span>4 м²</span><span>15 м²</span><span>30 м²</span><span>45 м²</span></div>
+          </div>
+
+          <div class="calc-row">
+            <span class="calc-label">Порода дерева</span>
+            <div class="pill-group cols-2" data-calc-wood>
+              <button type="button" class="chip-btn is-active" data-val="cedar">Канадский кедр</button>
+              <button type="button" class="chip-btn" data-val="thermo">Термоосина</button>
+              <button type="button" class="chip-btn" data-val="linden">Липа светлая</button>
+              <button type="button" class="chip-btn" data-val="alder">Чёрная ольха</button>
+            </div>
+          </div>
+
+          <div class="calc-row">
+            <span class="calc-label">Что включить</span>
+            <div class="check-grid">
+              <label class="opt-check"><input type="checkbox" checked data-extra="led"><span>Скрытая подсветка</span></label>
+              <label class="opt-check"><input type="checkbox" checked data-extra="salt"><span>Панно из соли</span></label>
+              <label class="opt-check"><input type="checkbox" data-extra="stove"><span>Печь и дымоход</span></label>
+              <label class="opt-check"><input type="checkbox" data-extra="window"><span>Панорамное окно</span></label>
+            </div>
+          </div>
+
+          <div class="calc-result">
+            <div>
+              <small>Ориентир с материалами и монтажом</small>
+              <strong data-calc-total>485 000 — 540 000 ₽</strong>
+            </div>
+            <span class="calc-days" data-calc-days>16–20 дней</span>
+          </div>
+
+          <div class="calc-inputs">
+            <input type="text" name="name" placeholder="Ваше имя" required autocomplete="name">
+            <input type="tel" name="phone" placeholder="+7 (___) ___-__-__" required autocomplete="tel">
+          </div>
+
+          <button type="submit" class="btn-primary full btn-lg">
+            <span>Получить расчёт и консультацию</span>
+            <svg class="ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+          </button>
+          <p class="form-status" data-form-status role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ═══ FOOTER + MARK SHULGIN AUTHOR CREDIT ═══ -->
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <div>
+        <a class="logo" href="#top"><span class="logo-mark" aria-hidden="true"></span><span class="logo-text">КЕДР И ПАР</span></a>
+        <p class="footer-desc">Отделка частных парных и коммерческих банных комплексов под ключ. Собственный тёплый склад и столярный цех.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Разделы</h4>
+        <a href="#about">О мастерской</a>
+        <a href="#configurator">3D-макет</a>
+        <a href="#projects">Наши работы</a>
+        <a href="#materials">Материалы</a>
+      </div>
+      <div class="footer-col">
+        <h4>Связь</h4>
+        <a href="tel:+74958421960">+7 (495) 842-19-60</a>
+        <a href="mailto:hello@kedripar.ru">hello@kedripar.ru</a>
+        <span>Москва и Санкт-Петербург</span>
+      </div>
+    </div>
+
+    <div class="wrap footer-credit">
+      <div class="credit-left">
+        <span>© 2026 Кедр и Пар · Концепт-проект для портфолио</span>
+      </div>
+      <div class="credit-author">
+        <span>Дизайн и разработка:</span>
+        <a class="author-link" href="https://markchatgpt111-cyber.github.io/" target="_blank" rel="noopener noreferrer">Марк Шульгин</a>
+        <span class="credit-sep" aria-hidden="true">·</span>
+        <a href="https://t.me/mark_websites" target="_blank" rel="noopener noreferrer">Telegram @mark_websites</a>
+        <span class="credit-sep" aria-hidden="true">·</span>
+        <a href="https://wa.me/79935358696" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+        <span class="credit-sep" aria-hidden="true">·</span>
+        <a href="tel:+79935358696">+7 993 535-86-96</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ═══ PROJECT DETAIL MODAL ═══ -->
+  <dialog class="proj-modal" data-modal>
+    <div class="modal-box">
+      <button type="button" class="modal-close" data-modal-close aria-label="Закрыть">×</button>
+      <div class="modal-media"><img src="./assets/project-cedar.jpg" alt="Превью проекта" data-modal-img></div>
+      <div class="modal-body">
+        <span class="pcard-badge static" data-modal-badge></span>
+        <h3 data-modal-title></h3>
+        <p data-modal-desc></p>
+        <dl class="modal-specs" data-modal-specs></dl>
+        <a class="btn-primary" href="#estimate" data-modal-cta>
+          <span>Рассчитать похожую парную</span>
+          <svg class="ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+        </a>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js" defer></script>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

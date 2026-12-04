@@ -1,0 +1,22 @@
+# Марк Шульгин, веб-разработчик
+
+> Марк разрабатывает сайты, интернет-магазины и Telegram-ботов для бизнеса. Работает лично, без посредников. Стоимость и состав работ фиксируются после обсуждения задачи, до начала работы.
+
+Раньше работы публиковались под названием Verto Studio.
+
+## Основное
+- [Главная (RU)](https://markshulgin.ru/): подход, работы, процесс, частые вопросы и контакты
+- [Home (EN)](https://markshulgin.ru/en/): English version
+- Motion- и 3D-сайты: [CHRONOS](https://markshulgin.ru/motion/chronos/), [AERO](https://markshulgin.ru/motion/aero/), [VERSO](https://markshulgin.ru/motion/verso/), [AURIS](https://markshulgin.ru/motion/auris/), [AURA](https://markshulgin.ru/motion/aura/)
+- [Telegram](https://t.me/mark_websites)
+
+## Кейсы
+- [THE WESHALKA](https://markshulgin.ru/case/weshalka/): интернет-магазин верхней одежды, коммерческий проект
+- [Lead Agent](https://markshulgin.ru/case/lead-agent/): поиск запросов в Telegram, собственный продукт
+- [Lead Desk](https://markshulgin.ru/case/lead-desk/): сайт, бот и Mini App для первого обращения, собственный продукт
+- [СЕВЕР ДОМ](https://markshulgin.ru/case/homes/), [FORMA CLUB](https://markshulgin.ru/case/fitness/), [ЧАСТНАЯ ПРАКТИКА](https://markshulgin.ru/case/law/), [IVORY](https://markshulgin.ru/case/ivory/), [FORM SUPPLY](https://markshulgin.ru/case/yeezy/), [AirPods Pro 2](https://markshulgin.ru/case/airpods/), [Отклик](https://markshulgin.ru/case/otklik/): портфолио-концепции
+
+## Правила
+- В портфолио реальные экраны сайтов и стоковые фотографии с указанием авторов: https://markshulgin.ru/photo-credits/
+- [Конфиденциальность](https://markshulgin.ru/privacy.html)
+- [О сайте](https://markshulgin.ru/terms.html)
