@@ -1,22 +1,24 @@
 # Марк Шульгин, веб-разработчик
 
-> Марк разрабатывает сайты, интернет-магазины и Telegram-ботов для бизнеса. Работает лично, без посредников. Стоимость и состав работ фиксируются после обсуждения задачи, до начала работы.
+> Создание сайтов и интернет-магазинов для бизнеса, редизайн, разработка Telegram-ботов. Удалённая работа по России. Цена и срок зависят от задачи.
 
-Раньше работы публиковались под названием Verto Studio.
+## Портфолио
+- [Главная на русском](https://markchatgpt111-cyber.github.io/)
+- [Home in English](https://markchatgpt111-cyber.github.io/en/)
+- [Условия удалённой работы](https://markchatgpt111-cyber.github.io/goroda/)
+- [Пример в Санкт-Петербурге](https://markchatgpt111-cyber.github.io/goroda/sankt-peterburg/)
+- [THE WESHALKA, клиентский проект](https://markchatgpt111-cyber.github.io/case/weshalka/)
+- [Lead Desk, собственный продукт](https://markchatgpt111-cyber.github.io/case/lead-desk/)
+- [КЕДР И ПАР, демонстрация](https://markchatgpt111-cyber.github.io/case/kedr-i-par/)
 
-## Основное
-- [Главная (RU)](https://markshulgin.ru/): подход, работы, процесс, частые вопросы и контакты
-- [Home (EN)](https://markshulgin.ru/en/): English version
-- Motion- и 3D-сайты: [CHRONOS](https://markshulgin.ru/motion/chronos/), [AERO](https://markshulgin.ru/motion/aero/), [VERSO](https://markshulgin.ru/motion/verso/), [AURIS](https://markshulgin.ru/motion/auris/), [AURA](https://markshulgin.ru/motion/aura/)
+## Услуги
+- [Сайт компании](https://markchatgpt111-cyber.github.io/uslugi/sait-dlya-uslug/)
+- [Лендинг](https://markchatgpt111-cyber.github.io/uslugi/landing/)
+- [Интернет-магазин](https://markchatgpt111-cyber.github.io/uslugi/internet-magazin/)
+- [Обновление сайта](https://markchatgpt111-cyber.github.io/uslugi/redizain/)
+- [Telegram-боты](https://markchatgpt111-cyber.github.io/uslugi/telegram-boty/)
+- [Сайты с 3D](https://markchatgpt111-cyber.github.io/uslugi/3d-sait/)
+
+## Связь
+- [Обсудить задачу](https://markchatgpt111-cyber.github.io/#contact)
 - [Telegram](https://t.me/mark_websites)
-
-## Кейсы
-- [THE WESHALKA](https://markshulgin.ru/case/weshalka/): интернет-магазин верхней одежды, коммерческий проект
-- [Lead Agent](https://markshulgin.ru/case/lead-agent/): поиск запросов в Telegram, собственный продукт
-- [Lead Desk](https://markshulgin.ru/case/lead-desk/): сайт, бот и Mini App для первого обращения, собственный продукт
-- [СЕВЕР ДОМ](https://markshulgin.ru/case/homes/), [FORMA CLUB](https://markshulgin.ru/case/fitness/), [ЧАСТНАЯ ПРАКТИКА](https://markshulgin.ru/case/law/), [IVORY](https://markshulgin.ru/case/ivory/), [FORM SUPPLY](https://markshulgin.ru/case/yeezy/), [AirPods Pro 2](https://markshulgin.ru/case/airpods/), [Отклик](https://markshulgin.ru/case/otklik/): портфолио-концепции
-
-## Правила
-- В портфолио реальные экраны сайтов и стоковые фотографии с указанием авторов: https://markshulgin.ru/photo-credits/
-- [Конфиденциальность](https://markshulgin.ru/privacy.html)
-- [О сайте](https://markshulgin.ru/terms.html)
